@@ -1,0 +1,17 @@
+body,
+html {
+  padding: 0px;
+  margin: 0px;
+  font-family: 'Pally', sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: 'Pally';
+  src: url('assets/fonts/Pally-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
